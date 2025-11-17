@@ -14,8 +14,8 @@ class mod_db
 		##### Setting SQL Vars #####
 		$sql_host = "localhost";
 		$sql_name = "company_info";
-		$sql_user = "root";	
-		$sql_pass = "";
+		$sql_user = "enrique";	
+		$sql_pass = "1234";
 
 		$dsn = "mysql:host=$sql_host;dbname=$sql_name;charset=utf8mb4";
 		try {
